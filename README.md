@@ -1,7 +1,6 @@
 # BinCollectionAPI
 ***Developed by Jack Milner***
 ###
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/jackmilner)
 ## Background
 * An API that can return waste collection dates for your local council
 * Works for every bin
